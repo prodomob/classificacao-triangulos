@@ -1,4 +1,4 @@
-# classificacao de triangulos
+# Classificação de Triângulos 
 
 Projeto desenvolvido em Python para praticar estruturas condicionais.
 
